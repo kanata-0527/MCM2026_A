@@ -1,0 +1,7 @@
+Category,Min %,Min Scenario,Max %,Max Scenario
+Screen,0.00,Background Audio,49.61,Daytime
+CPU,11.35,Deep Sleep,47.81,Local Video
+Network,0.75,Local Video,26.42,Hotspot Downloading
+Background,0.55,Hardcore Gaming,38.68,Background Audio
+GPS,0.56,Video Call,9.66,Deep Sleep
+Idle,0.84,Video Call,14.49,Deep Sleep
